@@ -1,4 +1,5 @@
 # List of Free Learning Resources In Many Languages
+> This repository is a collection of freely available programming books and resources contributed by developers around the world.
 
 <div align="center" markdown="1">
 
