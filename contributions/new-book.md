@@ -1,0 +1,1 @@
+- [Awesome New Book](https://example.com) — Author Name (free)
